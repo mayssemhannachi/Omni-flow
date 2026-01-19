@@ -1,0 +1,8 @@
+{
+  "name": "Omni-Flow",
+  "description": "A multimodal AI agent that supervises multi-step physical tasks in real-time, detecting errors and providing causal intervention.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
